@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Каталог</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <header class="header">
+    <h1>Каталог пакетов услуг и товаров от yapuq</h1>
+    <p class="subtitle">Выберите какое количество здёзд вы хотите приобрести</p>
+  </header>
+
+  <main id="catalog" class="grid"></main>
+
+<footer class="cart-bar">
+  <div>
+    <div id="cart-count">Выбрано: 0</div>
+    <div id="cart-sum" class="sum">0 ₽</div>
+  </div>
+  <div class="cart-actions">
+    <button id="checkout-btn" class="btn" disabled>Оформить</button>
+    <button id="pay-btn" class="btn-primary" disabled>Оплатить</button>
+  </div>
+</footer>
+
+
+  <script src="app.js"></script>
+</body>
+</html>
